@@ -1,0 +1,8 @@
+config/
+data/
+logs/
+exports/
+screenshots/
+sessions/
+__pycache__/
+*.pyc
